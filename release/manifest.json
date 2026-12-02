@@ -59,9 +59,9 @@
     {
       "name": "direct",
       "behavior": "domain",
-      "entries": 3175,
-      "list": 58301,
-      "mrs": 30073
+      "entries": 3165,
+      "list": 57841,
+      "mrs": 29827
     },
     {
       "name": "direct-core",
