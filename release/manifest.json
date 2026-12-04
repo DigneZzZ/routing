@@ -59,16 +59,16 @@
     {
       "name": "direct",
       "behavior": "domain",
-      "entries": 3165,
-      "list": 57841,
-      "mrs": 29827
+      "entries": 3166,
+      "list": 57859,
+      "mrs": 29812
     },
     {
       "name": "direct-core",
       "behavior": "domain",
-      "entries": 1226,
-      "list": 19568,
-      "mrs": 10155
+      "entries": 1227,
+      "list": 19586,
+      "mrs": 10098
     },
     {
       "name": "direct-ios",
@@ -94,16 +94,16 @@
     {
       "name": "proxy-ip-full",
       "behavior": "ipcidr",
-      "entries": 1816,
-      "list": 29440,
-      "mrs": 7463
+      "entries": 1803,
+      "list": 29234,
+      "mrs": 7418
     },
     {
       "name": "ru-ip",
       "behavior": "ipcidr",
-      "entries": 25421,
-      "list": 451378,
-      "mrs": 120675
+      "entries": 25451,
+      "list": 452007,
+      "mrs": 120600
     },
     {
       "name": "refilter-domain",
