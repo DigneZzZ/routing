@@ -3,9 +3,9 @@
     {
       "name": "reject",
       "behavior": "domain",
-      "entries": 1226,
-      "list": 27186,
-      "mrs": 11278
+      "entries": 1232,
+      "list": 27296,
+      "mrs": 11442
     },
     {
       "name": "proxy",
@@ -24,9 +24,9 @@
     {
       "name": "ai",
       "behavior": "domain",
-      "entries": 225,
-      "list": 4246,
-      "mrs": 2350
+      "entries": 227,
+      "list": 4268,
+      "mrs": 2362
     },
     {
       "name": "youtube",
@@ -94,16 +94,16 @@
     {
       "name": "proxy-ip-full",
       "behavior": "ipcidr",
-      "entries": 1803,
-      "list": 29234,
-      "mrs": 7418
+      "entries": 1799,
+      "list": 29169,
+      "mrs": 7388
     },
     {
       "name": "ru-ip",
       "behavior": "ipcidr",
-      "entries": 25451,
-      "list": 452007,
-      "mrs": 120600
+      "entries": 25473,
+      "list": 452248,
+      "mrs": 120901
     },
     {
       "name": "refilter-domain",
@@ -122,9 +122,9 @@
     {
       "name": "refilter-ip",
       "behavior": "ipcidr",
-      "entries": 1131,
-      "list": 19376,
-      "mrs": 2772
+      "entries": 1137,
+      "list": 19472,
+      "mrs": 2784
     },
     {
       "name": "refilter-ip-full",

@@ -78,10 +78,10 @@ https://raw.githubusercontent.com/DigneZzZ/routing/main/release/<файл>
 
 | Файл | Формат | Записей | .list | .mrs | Назначение |
 |---|---|---|---|---|---|
-| `reject` | domain · list · mrs | 1,226 | 26.5 KB | 11.0 KB | реклама и телеметрия → REJECT |
+| `reject` | domain · list · mrs | 1,232 | 26.7 KB | 11.2 KB | реклама и телеметрия → REJECT |
 | `proxy` | domain · list · mrs | 155 | 3.2 KB | 1.7 KB | Telegram, GitHub, WhatsApp, заблокированные РКН сайты → VPN |
 | `discord` | domain · list · mrs | 28 | 0.6 KB | 0.4 KB | Discord → своя группа |
-| `ai` | domain · list · mrs | 225 | 4.1 KB | 2.3 KB | ChatGPT, Claude, Gemini, Copilot и другие → VPN |
+| `ai` | domain · list · mrs | 227 | 4.2 KB | 2.3 KB | ChatGPT, Claude, Gemini, Copilot и другие → VPN |
 | `youtube` | domain · list · mrs | 176 | 2.7 KB | 1.3 KB | YouTube → своя группа |
 | `crypto` | domain · list · mrs | 96 | 1.4 KB | 0.9 KB | криптобиржи и агрегаторы → VPN |
 | `ip-check` | domain · list · mrs | 13 | 0.4 KB | 0.3 KB | сервисы проверки IP → DIRECT (показывают реальный IP) |
@@ -91,11 +91,11 @@ https://raw.githubusercontent.com/DigneZzZ/routing/main/release/<файл>
 | `direct-ios` | domain · list · mrs | 155 | 2.3 KB | 1.3 KB | минимальный DIRECT: банки, госуслуги, связь, Apple, Microsoft, Google Play |
 | `direct-ip` | ipcidr · list · mrs | 28 | 0.4 KB | 0.2 KB | приватные и служебные сети → DIRECT |
 | `proxy-ip` | ipcidr · list · mrs | 5 | 0.2 KB | 0.1 KB | CIDR, которые нужно увести из-под geoip:ru → VPN |
-| `proxy-ip-full` | ipcidr · list · mrs | 1,803 | 28.5 KB | 7.2 KB | полный набор Telegram / Cloudflare / Discord CIDR |
-| `ru-ip` | ipcidr · list · mrs | 25,451 | 441.4 KB | 117.8 KB | российские IP → DIRECT |
+| `proxy-ip-full` | ipcidr · list · mrs | 1,799 | 28.5 KB | 7.2 KB | полный набор Telegram / Cloudflare / Discord CIDR |
+| `ru-ip` | ipcidr · list · mrs | 25,473 | 441.6 KB | 118.1 KB | российские IP → DIRECT |
 | `refilter-domain` | domain · list · mrs | 21,991 | 384.7 KB | 171.9 KB | реестр РКН, только то, что перекрывает DIRECT-правила |
 | `refilter-domain-full` | domain · list · mrs | 74,735 | 1301.0 KB | 525.4 KB | полный реестр РКН (нужен только при direct-by-default) |
-| `refilter-ip` | ipcidr · list · mrs | 1,131 | 18.9 KB | 2.7 KB | IP из реестра РКН, попадающие в geoip:ru |
+| `refilter-ip` | ipcidr · list · mrs | 1,137 | 19.0 KB | 2.7 KB | IP из реестра РКН, попадающие в geoip:ru |
 | `refilter-ip-full` | ipcidr · list · mrs | 25,277 | 425.1 KB | 50.1 KB | полный IP-реестр РКН |
 | `vpndetect` | domain · list · mrs | 13 | 0.4 KB | 0.3 KB |  |
 | `refilter-community` | domain · list · mrs | 16 | 0.4 KB | 0.2 KB |  |
@@ -133,10 +133,10 @@ DIRECT: домены в российских TLD и поддомены серв�
 
 | Файл | Для кого | Правил загрузится | Реестр РКН |
 |---|---|---|---|
-| [`template-mobile.yaml`](template-mobile.yaml) | телефон, облегчённый | 29 KB | нет |
+| [`template-mobile.yaml`](template-mobile.yaml) | телефон, облегчённый | 30 KB | нет |
 | [`template-mobile-full.yaml`](template-mobile-full.yaml) | телефон, полный | 322 KB | да |
 | [`template.yaml`](template.yaml) | компьютер, полный | 347 KB | да |
-| [`template-lite.yaml`](template-lite.yaml) | компьютер, облегчённый | 54 KB | нет |
+| [`template-lite.yaml`](template-lite.yaml) | компьютер, облегчённый | 55 KB | нет |
 
 Мобильные варианты не просто меньше: в них выключен `find-process-mode`,
 поэтому mihomo не ищет процесс на каждое соединение, а все наборы правил
@@ -193,9 +193,9 @@ Google-push.
 |---|---|---|---|
 | [`config-ios.json`](v2ray/config-ios.json) | 5 KB | 177 | iOS — минимальный, только необходимое |
 | [`config-mobile.json`](v2ray/config-mobile.json) | 33 KB | 1,371 | iOS и Android — рекомендуемый |
-| [`config-mobile-full.json`](v2ray/config-mobile-full.json) | 589 KB | 24,516 | Android и мощные iOS: + реестр РКН |
+| [`config-mobile-full.json`](v2ray/config-mobile-full.json) | 589 KB | 24,522 | Android и мощные iOS: + реестр РКН |
 | [`config.json`](v2ray/config.json) | 122 KB | 3,338 | десктоп |
-| [`config_full.json`](v2ray/config_full.json) | 927 KB | 26,483 | десктоп: + реестр РКН |
+| [`config_full.json`](v2ray/config_full.json) | 927 KB | 26,489 | десктоп: + реестр РКН |
 
 > В `outbounds` есть только `direct` и `block`. Добавьте свой outbound с тегом
 > `proxy` — без него Xray отбросит соединения (не пустит их напрямую).
@@ -203,10 +203,10 @@ Google-push.
 ### geosite.dat / geoip.dat
 
 ```
-https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geosite.dat        # 607.9 KB — с реестром РКН
-https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geoip.dat          # 794.9 KB
-https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geosite.dat   # 158.9 KB — без реестра, для телефонов
-https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geoip.dat     # 783.8 KB
+https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geosite.dat        # 608.0 KB — с реестром РКН
+https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geoip.dat          # 795.2 KB
+https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geosite.dat   # 159.0 KB — без реестра, для телефонов
+https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geoip.dat     # 784.1 KB
 ```
 
 Файлы стандартные (protobuf v2ray/v2fly), подходят для V2Ray, Xray, sing-box и
@@ -223,10 +223,10 @@ https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geoip.dat     # 783
 | `geosite:apple` | 1,669 | да |
 | `geosite:whitelist` | 1,168 | да |
 | `geosite:category-ru` | 1,168 | да |
-| `geosite:category-ads` | 911 | да |
+| `geosite:category-ads` | 917 | да |
 | `geosite:microsoft` | 748 | да |
 | `geosite:win-spy` | 327 | да |
-| `geosite:ai` | 239 | да |
+| `geosite:ai` | 241 | да |
 | `geosite:youtube` | 177 | да |
 | `geosite:private` | 124 | да |
 | `geosite:crypto` | 96 | да |
@@ -263,9 +263,9 @@ https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geoip.dat     # 783
 
 | Категория | CIDR | Есть в mobile-файле |
 |---|---|---|
-| `geoip:ru` | 25,451 | да |
-| `geoip:whitelist` | 25,451 | да |
-| `geoip:blocked-ru` | 1,131 | нет |
+| `geoip:ru` | 25,473 | да |
+| `geoip:whitelist` | 25,473 | да |
+| `geoip:blocked-ru` | 1,137 | нет |
 | `geoip:private` | 28 | да |
 | `geoip:telegram` | 12 | да |
 
