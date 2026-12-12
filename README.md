@@ -81,7 +81,7 @@ https://raw.githubusercontent.com/DigneZzZ/routing/main/release/<файл>
 | `reject` | domain · list · mrs | 1,232 | 26.7 KB | 11.2 KB | реклама и телеметрия → REJECT |
 | `proxy` | domain · list · mrs | 155 | 3.2 KB | 1.7 KB | Telegram, GitHub, WhatsApp, заблокированные РКН сайты → VPN |
 | `discord` | domain · list · mrs | 28 | 0.6 KB | 0.4 KB | Discord → своя группа |
-| `ai` | domain · list · mrs | 227 | 4.2 KB | 2.3 KB | ChatGPT, Claude, Gemini, Copilot и другие → VPN |
+| `ai` | domain · list · mrs | 235 | 4.4 KB | 2.4 KB | ChatGPT, Claude, Gemini, Copilot и другие → VPN |
 | `youtube` | domain · list · mrs | 176 | 2.7 KB | 1.3 KB | YouTube → своя группа |
 | `crypto` | domain · list · mrs | 96 | 1.4 KB | 0.9 KB | криптобиржи и агрегаторы → VPN |
 | `ip-check` | domain · list · mrs | 13 | 0.4 KB | 0.3 KB | сервисы проверки IP → DIRECT (показывают реальный IP) |
@@ -203,9 +203,9 @@ Google-push.
 ### geosite.dat / geoip.dat
 
 ```
-https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geosite.dat        # 608.0 KB — с реестром РКН
+https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geosite.dat        # 608.3 KB — с реестром РКН
 https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geoip.dat          # 795.2 KB
-https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geosite.dat   # 159.0 KB — без реестра, для телефонов
+https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geosite.dat   # 159.3 KB — без реестра, для телефонов
 https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geoip.dat     # 784.1 KB
 ```
 
@@ -226,7 +226,7 @@ https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geoip.dat     # 784
 | `geosite:category-ads` | 917 | да |
 | `geosite:microsoft` | 748 | да |
 | `geosite:win-spy` | 327 | да |
-| `geosite:ai` | 241 | да |
+| `geosite:ai` | 249 | да |
 | `geosite:youtube` | 177 | да |
 | `geosite:private` | 124 | да |
 | `geosite:crypto` | 96 | да |
