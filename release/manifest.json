@@ -3,9 +3,9 @@
     {
       "name": "reject",
       "behavior": "domain",
-      "entries": 1232,
-      "list": 27296,
-      "mrs": 11442
+      "entries": 1231,
+      "list": 27290,
+      "mrs": 11433
     },
     {
       "name": "proxy",
@@ -24,16 +24,16 @@
     {
       "name": "ai",
       "behavior": "domain",
-      "entries": 235,
-      "list": 4527,
-      "mrs": 2463
+      "entries": 237,
+      "list": 4552,
+      "mrs": 2470
     },
     {
       "name": "youtube",
       "behavior": "domain",
-      "entries": 176,
-      "list": 2807,
-      "mrs": 1332
+      "entries": 177,
+      "list": 2831,
+      "mrs": 1358
     },
     {
       "name": "crypto",
@@ -59,16 +59,16 @@
     {
       "name": "direct",
       "behavior": "domain",
-      "entries": 3166,
-      "list": 57859,
-      "mrs": 29812
+      "entries": 3173,
+      "list": 57940,
+      "mrs": 29952
     },
     {
       "name": "direct-core",
       "behavior": "domain",
-      "entries": 1227,
-      "list": 19586,
-      "mrs": 10098
+      "entries": 1234,
+      "list": 19667,
+      "mrs": 10302
     },
     {
       "name": "direct-ios",
