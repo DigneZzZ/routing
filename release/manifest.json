@@ -24,9 +24,9 @@
     {
       "name": "ai",
       "behavior": "domain",
-      "entries": 237,
-      "list": 4552,
-      "mrs": 2470
+      "entries": 239,
+      "list": 4587,
+      "mrs": 2480
     },
     {
       "name": "youtube",
@@ -59,16 +59,16 @@
     {
       "name": "direct",
       "behavior": "domain",
-      "entries": 3173,
-      "list": 57940,
-      "mrs": 29952
+      "entries": 3175,
+      "list": 57963,
+      "mrs": 29998
     },
     {
       "name": "direct-core",
       "behavior": "domain",
-      "entries": 1234,
-      "list": 19667,
-      "mrs": 10302
+      "entries": 1236,
+      "list": 19690,
+      "mrs": 10240
     },
     {
       "name": "direct-ios",
