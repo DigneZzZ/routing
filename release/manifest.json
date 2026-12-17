@@ -94,16 +94,16 @@
     {
       "name": "proxy-ip-full",
       "behavior": "ipcidr",
-      "entries": 1799,
-      "list": 29169,
-      "mrs": 7388
+      "entries": 1810,
+      "list": 29342,
+      "mrs": 7452
     },
     {
       "name": "ru-ip",
       "behavior": "ipcidr",
-      "entries": 25473,
-      "list": 452248,
-      "mrs": 120901
+      "entries": 25492,
+      "list": 452600,
+      "mrs": 121303
     },
     {
       "name": "refilter-domain",
