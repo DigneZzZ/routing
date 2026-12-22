@@ -86,8 +86,8 @@ https://raw.githubusercontent.com/DigneZzZ/routing/main/release/<файл>
 | `crypto` | domain · list · mrs | 96 | 1.4 KB | 0.9 KB | криптобиржи и агрегаторы → VPN |
 | `ip-check` | domain · list · mrs | 13 | 0.4 KB | 0.3 KB | сервисы проверки IP → DIRECT (показывают реальный IP) |
 | `games` | domain · list · mrs | 118 | 2.4 KB | 1.4 KB | Steam, Epic, Riot, Roblox, EFT → своя группа |
-| `direct` | domain · list · mrs | 3,175 | 56.6 KB | 29.3 KB | российские сервисы, Microsoft, Apple, Google Play, Twitch → DIRECT |
-| `direct-core` | domain · list · mrs | 1,236 | 19.2 KB | 10.0 KB | то же самое для телефонов: без «парковочных» доменов Apple и Microsoft |
+| `direct` | domain · list · mrs | 3,176 | 56.6 KB | 29.3 KB | российские сервисы, Microsoft, Apple, Google Play, Twitch → DIRECT |
+| `direct-core` | domain · list · mrs | 1,237 | 19.2 KB | 10.0 KB | то же самое для телефонов: без «парковочных» доменов Apple и Microsoft |
 | `direct-ios` | domain · list · mrs | 155 | 2.3 KB | 1.3 KB | минимальный DIRECT: банки, госуслуги, связь, Apple, Microsoft, Google Play |
 | `direct-ip` | ipcidr · list · mrs | 28 | 0.4 KB | 0.2 KB | приватные и служебные сети → DIRECT |
 | `proxy-ip` | ipcidr · list · mrs | 5 | 0.2 KB | 0.1 KB | CIDR, которые нужно увести из-под geoip:ru → VPN |
@@ -192,10 +192,10 @@ Google-push.
 | Конфиг | Размер | Правил | Для кого |
 |---|---|---|---|
 | [`config-ios.json`](v2ray/config-ios.json) | 5 KB | 177 | iOS — минимальный, только необходимое |
-| [`config-mobile.json`](v2ray/config-mobile.json) | 33 KB | 1,380 | iOS и Android — рекомендуемый |
-| [`config-mobile-full.json`](v2ray/config-mobile-full.json) | 589 KB | 24,531 | Android и мощные iOS: + реестр РКН |
-| [`config.json`](v2ray/config.json) | 122 KB | 3,347 | десктоп |
-| [`config_full.json`](v2ray/config_full.json) | 927 KB | 26,498 | десктоп: + реестр РКН |
+| [`config-mobile.json`](v2ray/config-mobile.json) | 33 KB | 1,381 | iOS и Android — рекомендуемый |
+| [`config-mobile-full.json`](v2ray/config-mobile-full.json) | 589 KB | 24,532 | Android и мощные iOS: + реестр РКН |
+| [`config.json`](v2ray/config.json) | 122 KB | 3,348 | десктоп |
+| [`config_full.json`](v2ray/config_full.json) | 927 KB | 26,499 | десктоп: + реестр РКН |
 
 > В `outbounds` есть только `direct` и `block`. Добавьте свой outbound с тегом
 > `proxy` — без него Xray отбросит соединения (не пустит их напрямую).
@@ -221,8 +221,8 @@ https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geoip.dat     # 785
 |---|---|---|
 | `geosite:category-geoblock-ru` | 21,991 | нет |
 | `geosite:apple` | 1,671 | да |
-| `geosite:whitelist` | 1,178 | да |
-| `geosite:category-ru` | 1,178 | да |
+| `geosite:whitelist` | 1,179 | да |
+| `geosite:category-ru` | 1,179 | да |
 | `geosite:category-ads` | 916 | да |
 | `geosite:microsoft` | 748 | да |
 | `geosite:win-spy` | 327 | да |

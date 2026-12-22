@@ -59,16 +59,16 @@
     {
       "name": "direct",
       "behavior": "domain",
-      "entries": 3175,
-      "list": 57963,
-      "mrs": 29998
+      "entries": 3176,
+      "list": 57975,
+      "mrs": 30018
     },
     {
       "name": "direct-core",
       "behavior": "domain",
-      "entries": 1236,
-      "list": 19690,
-      "mrs": 10240
+      "entries": 1237,
+      "list": 19702,
+      "mrs": 10267
     },
     {
       "name": "direct-ios",
