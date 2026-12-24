@@ -60,15 +60,15 @@
       "name": "direct",
       "behavior": "domain",
       "entries": 3176,
-      "list": 57975,
-      "mrs": 30018
+      "list": 57936,
+      "mrs": 29939
     },
     {
       "name": "direct-core",
       "behavior": "domain",
-      "entries": 1237,
-      "list": 19702,
-      "mrs": 10267
+      "entries": 1232,
+      "list": 19603,
+      "mrs": 10240
     },
     {
       "name": "direct-ios",
