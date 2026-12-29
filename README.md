@@ -79,15 +79,15 @@ https://raw.githubusercontent.com/DigneZzZ/routing/main/release/<файл>
 | Файл | Формат | Записей | .list | .mrs | Назначение |
 |---|---|---|---|---|---|
 | `reject` | domain · list · mrs | 1,231 | 26.7 KB | 11.2 KB | реклама и телеметрия → REJECT |
-| `proxy` | domain · list · mrs | 155 | 3.2 KB | 1.7 KB | Telegram, GitHub, WhatsApp, заблокированные РКН сайты → VPN |
+| `proxy` | domain · list · mrs | 136 | 2.4 KB | 1.5 KB | Telegram, GitHub, WhatsApp, заблокированные РКН сайты → VPN |
 | `discord` | domain · list · mrs | 28 | 0.6 KB | 0.4 KB | Discord → своя группа |
-| `ai` | domain · list · mrs | 251 | 4.7 KB | 2.5 KB | ChatGPT, Claude, Gemini, Copilot и другие → VPN |
-| `youtube` | domain · list · mrs | 177 | 2.8 KB | 1.3 KB | YouTube → своя группа |
+| `ai` | domain · list · mrs | 253 | 4.7 KB | 2.6 KB | ChatGPT, Claude, Gemini, Copilot и другие → VPN |
+| `youtube` | domain · list · mrs | 192 | 3.0 KB | 1.4 KB | YouTube → своя группа |
 | `crypto` | domain · list · mrs | 96 | 1.4 KB | 0.9 KB | криптобиржи и агрегаторы → VPN |
 | `ip-check` | domain · list · mrs | 13 | 0.4 KB | 0.3 KB | сервисы проверки IP → DIRECT (показывают реальный IP) |
 | `games` | domain · list · mrs | 118 | 2.4 KB | 1.4 KB | Steam, Epic, Riot, Roblox, EFT → своя группа |
-| `direct` | domain · list · mrs | 3,177 | 56.6 KB | 29.2 KB | российские сервисы, Microsoft, Apple, Google Play, Twitch → DIRECT |
-| `direct-core` | domain · list · mrs | 1,233 | 19.2 KB | 10.0 KB | то же самое для телефонов: без «парковочных» доменов Apple и Microsoft |
+| `direct` | domain · list · mrs | 3,181 | 56.7 KB | 29.3 KB | российские сервисы, Microsoft, Apple, Google Play, Twitch → DIRECT |
+| `direct-core` | domain · list · mrs | 1,237 | 19.2 KB | 9.9 KB | то же самое для телефонов: без «парковочных» доменов Apple и Microsoft |
 | `direct-ios` | domain · list · mrs | 155 | 2.3 KB | 1.3 KB | минимальный DIRECT: банки, госуслуги, связь, Apple, Microsoft, Google Play |
 | `direct-ip` | ipcidr · list · mrs | 28 | 0.4 KB | 0.2 KB | приватные и служебные сети → DIRECT |
 | `proxy-ip` | ipcidr · list · mrs | 5 | 0.2 KB | 0.1 KB | CIDR, которые нужно увести из-под geoip:ru → VPN |
@@ -192,10 +192,10 @@ Google-push.
 | Конфиг | Размер | Правил | Для кого |
 |---|---|---|---|
 | [`config-ios.json`](v2ray/config-ios.json) | 5 KB | 177 | iOS — минимальный, только необходимое |
-| [`config-mobile.json`](v2ray/config-mobile.json) | 33 KB | 1,377 | iOS и Android — рекомендуемый |
-| [`config-mobile-full.json`](v2ray/config-mobile-full.json) | 589 KB | 24,529 | Android и мощные iOS: + реестр РКН |
-| [`config.json`](v2ray/config.json) | 122 KB | 3,349 | десктоп |
-| [`config_full.json`](v2ray/config_full.json) | 927 KB | 26,501 | десктоп: + реестр РКН |
+| [`config-mobile.json`](v2ray/config-mobile.json) | 33 KB | 1,381 | iOS и Android — рекомендуемый |
+| [`config-mobile-full.json`](v2ray/config-mobile-full.json) | 589 KB | 24,533 | Android и мощные iOS: + реестр РКН |
+| [`config.json`](v2ray/config.json) | 121 KB | 3,333 | десктоп |
+| [`config_full.json`](v2ray/config_full.json) | 926 KB | 26,485 | десктоп: + реестр РКН |
 
 > В `outbounds` есть только `direct` и `block`. Добавьте свой outbound с тегом
 > `proxy` — без него Xray отбросит соединения (не пустит их напрямую).
@@ -203,9 +203,9 @@ Google-push.
 ### geosite.dat / geoip.dat
 
 ```
-https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geosite.dat        # 606.5 KB — с реестром РКН
+https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geosite.dat        # 606.1 KB — с реестром РКН
 https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/geoip.dat          # 797.0 KB
-https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geosite.dat   # 157.5 KB — без реестра, для телефонов
+https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geosite.dat   # 157.1 KB — без реестра, для телефонов
 https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geoip.dat     # 785.8 KB
 ```
 
@@ -220,28 +220,28 @@ https://cdn.jsdelivr.net/gh/DigneZzZ/routing@main/v2ray/happ/geoip.dat     # 785
 | Категория | Записей | Есть в mobile-файле |
 |---|---|---|
 | `geosite:category-geoblock-ru` | 21,991 | нет |
-| `geosite:apple` | 1,666 | да |
-| `geosite:whitelist` | 1,167 | да |
-| `geosite:category-ru` | 1,167 | да |
-| `geosite:category-ads` | 916 | да |
+| `geosite:apple` | 1,667 | да |
+| `geosite:whitelist` | 1,171 | да |
+| `geosite:category-ru` | 1,171 | да |
+| `geosite:category-ads` | 917 | да |
 | `geosite:microsoft` | 705 | да |
 | `geosite:win-spy` | 327 | да |
-| `geosite:ai` | 265 | да |
-| `geosite:youtube` | 178 | да |
+| `geosite:ai` | 267 | да |
+| `geosite:youtube` | 193 | да |
 | `geosite:private` | 124 | да |
 | `geosite:crypto` | 96 | да |
 | `geosite:ru-core` | 81 | да |
-| `geosite:github` | 64 | да |
 | `geosite:steam` | 61 | да |
 | `geosite:pinterest` | 52 | да |
 | `geosite:microsoft-core` | 49 | да |
 | `geosite:banned-ru` | 46 | да |
+| `geosite:github` | 44 | да |
 | `geosite:twitch` | 35 | да |
 | `geosite:epicgames` | 30 | да |
 | `geosite:discord` | 28 | да |
 | `geosite:ai-core` | 25 | да |
 | `geosite:google-deepmind` | 25 | да |
-| `geosite:telegram` | 21 | да |
+| `geosite:telegram` | 22 | да |
 | `geosite:apple-core` | 18 | да |
 | `geosite:hosting` | 14 | да |
 | `geosite:torrent` | 13 | да |
@@ -376,8 +376,8 @@ template.yaml                                       10 KB
 v2ray/config-ios.json                                5 KB
 v2ray/config-mobile-full.json                      589 KB
 v2ray/config-mobile.json                            33 KB
-v2ray/config.json                                  122 KB
-v2ray/config_full.json                             927 KB
+v2ray/config.json                                  121 KB
+v2ray/config_full.json                             926 KB
 v2ray/geoip.dat                                    797 KB
 v2ray/geosite.dat                                  606 KB
 v2ray/happ/default.json                              2 KB
@@ -385,7 +385,7 @@ v2ray/happ/default_deeplink.txt                      2 KB
 v2ray/happ/full.json                                 2 KB
 v2ray/happ/full_deeplink.txt                         2 KB
 v2ray/happ/geoip.dat                               786 KB
-v2ray/happ/geosite.dat                             158 KB
+v2ray/happ/geosite.dat                             157 KB
 v2ray/incy/default.json                              2 KB
 v2ray/incy/default_deeplink.txt                      2 KB
 v2ray/incy/full.json                                 2 KB

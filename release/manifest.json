@@ -10,9 +10,9 @@
     {
       "name": "proxy",
       "behavior": "domain",
-      "entries": 155,
-      "list": 3307,
-      "mrs": 1719
+      "entries": 136,
+      "list": 2408,
+      "mrs": 1575
     },
     {
       "name": "discord",
@@ -24,16 +24,16 @@
     {
       "name": "ai",
       "behavior": "domain",
-      "entries": 251,
-      "list": 4803,
-      "mrs": 2589
+      "entries": 253,
+      "list": 4847,
+      "mrs": 2613
     },
     {
       "name": "youtube",
       "behavior": "domain",
-      "entries": 177,
-      "list": 2831,
-      "mrs": 1358
+      "entries": 192,
+      "list": 3079,
+      "mrs": 1479
     },
     {
       "name": "crypto",
@@ -59,16 +59,16 @@
     {
       "name": "direct",
       "behavior": "domain",
-      "entries": 3177,
-      "list": 57959,
-      "mrs": 29895
+      "entries": 3181,
+      "list": 58016,
+      "mrs": 30022
     },
     {
       "name": "direct-core",
       "behavior": "domain",
-      "entries": 1233,
-      "list": 19626,
-      "mrs": 10289
+      "entries": 1237,
+      "list": 19683,
+      "mrs": 10139
     },
     {
       "name": "direct-ios",
