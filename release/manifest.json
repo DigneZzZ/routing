@@ -59,16 +59,16 @@
     {
       "name": "direct",
       "behavior": "domain",
-      "entries": 3184,
-      "list": 58067,
-      "mrs": 29949
+      "entries": 3185,
+      "list": 58080,
+      "mrs": 29945
     },
     {
       "name": "direct-core",
       "behavior": "domain",
-      "entries": 1237,
-      "list": 19683,
-      "mrs": 10139
+      "entries": 1238,
+      "list": 19696,
+      "mrs": 10280
     },
     {
       "name": "direct-ios",
@@ -108,30 +108,30 @@
     {
       "name": "refilter-domain",
       "behavior": "domain",
-      "entries": 21991,
-      "list": 393918,
-      "mrs": 175980
+      "entries": 21989,
+      "list": 393885,
+      "mrs": 176027
     },
     {
       "name": "refilter-domain-full",
       "behavior": "domain",
-      "entries": 74735,
-      "list": 1332249,
-      "mrs": 538040
+      "entries": 74678,
+      "list": 1331171,
+      "mrs": 537461
     },
     {
       "name": "refilter-ip",
       "behavior": "ipcidr",
       "entries": 1136,
-      "list": 19456,
-      "mrs": 2782
+      "list": 19454,
+      "mrs": 2784
     },
     {
       "name": "refilter-ip-full",
       "behavior": "ipcidr",
-      "entries": 25277,
-      "list": 435281,
-      "mrs": 51255
+      "entries": 25241,
+      "list": 434826,
+      "mrs": 51344
     },
     {
       "name": "vpndetect",
